@@ -7,6 +7,8 @@
 
 #### Instalación de Angular para el proyecto 
 2. https://www.youtube.com/watch?v=kqYuyACFVkE&t=732s
+#### Lifecycle hook
+1. http://blog.enriqueoriol.com/2018/10/ciclos-de-vida-en-angular-la-guia-definitiva.html
 
 #### POO - CLASSES 
 1. https://www.youtube.com/watch?v=2ZphE5HcQPQ
